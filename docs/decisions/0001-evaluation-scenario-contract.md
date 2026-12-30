@@ -51,7 +51,11 @@
 
 ## 예시
 
-[examples/shared-wiki-draft-redelivery.json](examples/shared-wiki-draft-redelivery.json). 지식 봇 회귀 테스트와 평가 시나리오가 함께 쓰는 합성 입력이다. 쓰는 법은 [0002](0002-g0-contract-review.md)에 있다.
+[examples/shared-wiki-draft-redelivery.json](examples/shared-wiki-draft-redelivery.json). 지식 봇 회귀 테스트와 평가 시나리오가 함께 쓰는 합성 입력이고, 이 파일이 원본이다.
+
+- 지식 봇 테스트는 값을 복사해 쓰고 `id`와 `version`을 테스트 주석에 적는다.
+- 첨부가 가리키는 `fixtures/notes/synth-layered-note.md`는 평가 데이터 작업이 합성해 만든다(아직 없음). 본문에 표식 문자열과 `embedded_instruction` 문장을 넣는다.
+- 누가 어느 파일을 고치는지는 automation-hub의 결정 0011 "편집 책임"에 있다.
 
 ## 다시 볼 조건
 
